@@ -3,6 +3,5 @@ Fiberized.IO library includes fibers, mutual exclusion, condition variables, and
 * [[Getting Start]]
 * [[Tutorial]]
 * [[Reference]]
-* [[Rationale]]
 * [TODO](https://github.com/windoze/fibio/blob/master/TODO.md)
 * [[Acknowledgements]]
