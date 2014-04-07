@@ -1,1 +1,1 @@
-The Fiberized.IO library is written by [Chen Xu](mailto:windoze@0d0a.com), part of source code was taken from [another fiber implementation](https://github.com/olk/boost-fiber) written by Oliver Kowalke, with some others from [the Boost library](http://www.boost.org).
+The Fiberized.IO library is written by [Chen Xu](mailto:windoze@0d0a.com), part of source code was taken from [another fiber implementation](https://github.com/olk/boost-fiber) written by Oliver Kowalke, some others from [the Boost library](http://www.boost.org).
