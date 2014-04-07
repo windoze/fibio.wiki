@@ -22,7 +22,10 @@ int fibio::main(int argc, char *argv[]) {
 }
 </pre>
 
-The program is pretty straightforward:
-1. Create a `tcp_stream_acceptor`, which is fundamentally just a listening socket, binding to specific port.
-2. Accept the incoming connection and create a `fiber` with the established connection as the parameter
-3. ...
+The program is straightforward:
+
+1.  Creates a `tcp_stream_acceptor`, which is fundamentally just a listening socket, binds to a specific port.
+1.  Accepts the incoming connection and creates a fiber, with the function `connection_handler` as the entry, and passes established connection as the parameter.
+1.  Fiberized.IO has full support of C++ streams, hence the service fiber can be very simple, it just outputs every byte from the input buffer to the output stream. The procedure ends automatically when any direction of the TCP connection shuts down.
+
+There is still one thing you may noticed, the main function of the program is now `fibio::main`, instead of the `main` in the global namespace, the reason is we need some initializations before fibers can work, these efforts are encapsulated into a default implementation of `main`. The function is defined in [`fibio/fiberize.hpp`](https://github.com/windoze/fibio/blob/master/include/fibio/fiberize.hpp), check it out for more details.
