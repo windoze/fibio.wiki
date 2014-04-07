@@ -1,5 +1,5 @@
 * [`class fiber`](https://github.com/windoze/fibio/wiki/class-fiber)
-* [`namespace this_fiber`]()
+* [`namespace this_fiber`](https://github.com/windoze/fibio/wiki/namespace-this_fiber)
 * [`class mutex`]()
 * [`class timed_mutex`]()
 * [`class recursive_mutex`]()
