@@ -11,4 +11,4 @@ explicit fiber( Function&& f, Args&&... args )`<br>Creates new fiber object and 
         - `other`: another fiber object to construct this fiber object with
         - `f`: function to execute in the new fiber
         - `args... `: arguments to pass to the new function
-    + `operator=( fiber&& other )`<br>Assigns the state of other to *this using move semantics.
+    + `operator=( fiber&& other )`<br>Assigns the state of other to `*this` using move semantics.
