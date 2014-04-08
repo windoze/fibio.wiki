@@ -1,9 +1,9 @@
 Fibers allow multiple pieces of code to run asynchronously and simultaneously.
 
-* Types
+* <b>Types</b>
     + `id`: The fiber id type
     + `attributes`: Fiber attributes
-* Methods
+* <b>Methods</b>
     + `fiber()`
     + `fiber( fiber&& other )`
     + `template< class Function, class... Args >
