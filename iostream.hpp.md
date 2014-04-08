@@ -1,3 +1,4 @@
+<b>C++ streambuf/iostream support</b>
 * `enum duplex_mode`
     + `full_duplex`: Input and output operations are independent.
     + `half_duplex`: Stream flushes output buffer before actual reading operation, this is the default mode.
