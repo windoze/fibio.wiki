@@ -1,3 +1,4 @@
+<b>The class conforms to `std::shared_lock` in C++14</b>
 * <b>Member types</b>
     + `mutex_type`: `Mutex`
 * <b>Member functions</b>
