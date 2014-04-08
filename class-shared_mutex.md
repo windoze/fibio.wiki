@@ -8,4 +8,26 @@
     + `bool try_lock_shared()`
     + `template <class Rep, class Period> bool try_lock_shared_for(const std::chrono::duration<Rep, Period>& rel_time)`
     + `template <class Clock, class Duration> bool try_lock_shared_until(const std::chrono::time_point<Clock, Duration>& abs_time)`
-    + `unvoid lock_shared()`
+    + `void unlock_shared()`
+    + `void lock_upgrade()`
+    + `bool try_lock_upgrade()`
+    + `template <class Rep, class Period> bool try_lock_upgrade_for(const std::chrono::duration<Rep, Period>& rel_time)`
+    + `template <class Clock, class Duration> bool try_lock_upgrade_until(const std::chrono::time_point<Clock, Duration>& abs_time)`
+    + `void unlock_upgrade()`
+    + `void unlock_upgrade_and_lock()`
+    + `void unlock_and_lock_upgrade()`
+    + `bool try_unlock_upgrade_and_lock()`
+    + `template <class Rep, class Period> bool try_unlock_upgrade_and_lock_for(const std::chrono::duration<Rep, Period>& rel_time)`
+    + `template <class Clock, class Duration> bool try_unlock_upgrade_and_lock_until(const std::chrono::time_point<Clock, Duration>& abs_time)`
+    + `void unlock_and_lock_shared()`
+    + `bool try_unlock_shared_and_lock()`
+    + `template <class Rep, class Period>
+        bool try_unlock_shared_and_lock_for(const std::chrono::duration<Rep, Period>& rel_time)`
+    + `template <class Clock, class Duration>
+        bool try_unlock_shared_and_lock_until(const std::chrono::time_point<Clock, Duration>& abs_time)`
+    + `void unlock_upgrade_and_lock_shared()`
+    + `bool try_unlock_shared_and_lock_upgrade()`
+    + `template <class Rep, class Period>
+        bool try_unlock_shared_and_lock_upgrade_for(const std::chrono::duration<Rep, Period>& rel_time)`
+    + `template <class Clock, class Duration>
+        bool try_unlock_shared_and_lock_upgrade_until(const std::chrono::time_point<Clock, Duration>& abs_time)`
