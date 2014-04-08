@@ -6,7 +6,7 @@
 * [`class recursive_timed_mutex`](https://github.com/windoze/fibio/wiki/class-recursive_timed_mutex)
 * [`class condition_variable`](https://github.com/windoze/fibio/wiki/class-condition_variable)
 * [`class shared_mutex`](https://github.com/windoze/fibio/wiki/class-shared_mutex)
-* [`class shared_lock`](https://github.com/windoze/fibio/wiki/class-shared_lock)
+* [`class shared_lock`](http://en.cppreference.com/w/cpp/thread/shared_lock)
 * [`class barrier`](https://github.com/windoze/fibio/wiki/class-barrier)
 * [`class fiber_specific_ptr`](https://github.com/windoze/fibio/wiki/class-fiber_specific_ptr)
 * [`class fiber_group`](https://github.com/windoze/fibio/wiki/class-fiber_group)
