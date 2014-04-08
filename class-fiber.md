@@ -21,5 +21,5 @@ explicit fiber( Function&& f, Args&&... args )`<br>Creates new fiber object and 
     + `void swap(fiber &other)`<br>Exchanges two fiber objects.
         - `other`: the fiber to swap with
 * <b>Non-member functions</b>
-    + `std::swap( fiber &lhs, fiber &rhs )`<br>Overloads the `std::swap` algorithm for `fiber`. Exchanges the state of lhs with that of rhs. Effectively calls `lhs.swap(rhs)`.
+    + `void std::swap( fiber &lhs, fiber &rhs )`<br>Overloads the `std::swap` algorithm for `fiber`. Exchanges the state of lhs with that of rhs. Effectively calls `lhs.swap(rhs)`.
  
