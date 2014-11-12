@@ -38,8 +38,8 @@ class SomethingHandler : virtual public SomethingIf {
 
 int fibio::main(int argc, char **argv) {
   TFibioTCPServer server(boost::make_shared<SomethingProcessor>(boost::make_shared<SomethingHandler>()),
-                                   "9090",
-                                   boost::make_shared<TBinaryProtocolFactory>());
+                         "9090",
+                         boost::make_shared<TBinaryProtocolFactory>());
   server.serve();
   return 0;
 }
@@ -47,3 +47,29 @@ int fibio::main(int argc, char **argv) {
 Most parts of the server implementation are same as generated one, with few differences:
 * We use `TFibioTCPServer` instead of `TSimpleServer`, the `TServerTransport` and `TTransportFactory` parameters are not used.
 * The entry function is `fibio::main` instead of `main`, for simplification, of cause you can use your own code.
+
+The client code looks like:
+```
+#include "Something.h"  // As an example
+#include <boost/smart_ptr/make_shared.hpp>
+#include <thrift/transport/TSocket.h>
+#include <thrift/transport/TBufferTransports.h>
+#include <thrift/protocol/TBinaryProtocol.h>
+#include "thrift.hpp"
+#include <fibio/fiberize.hpp>
+
+using namespace apache::thrift;
+using namespace apache::thrift::protocol;
+using namespace apache::thrift::transport;
+using namespace Test;
+using boost:make_shared;
+
+int fibio::main(int argc, char **argv) {
+  boost::shared_ptr<TTransport> transport(new TFibioTCPTransport("localhost:9090"));
+  SomethingClient client(make_shared<TBinaryProtocol>(transport));
+  transport->open();
+  assert(client.mul10(8)==80);
+  transport->close();
+  return 0;
+}
+```
