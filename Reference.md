@@ -5,3 +5,4 @@
 * [`<fibio/fibers/stream/ssl.hpp>`](https://github.com/windoze/fibio/wiki/ssl.hpp)
 * [`<fibio/fibers/concurrent/concurrent_queue.hpp>`](https://github.com/windoze/fibio/wiki/concurrent_queue.hpp)
 * [`<fibio/fibers/fiberize.hpp>`](https://github.com/windoze/fibio/wiki/fiberize.hpp)
+* [`<fibio/thrift.hpp>`](https://github.com/windoze/fibio/wiki/thrift.hpp)
