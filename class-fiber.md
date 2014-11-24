@@ -12,7 +12,11 @@ explicit fiber( Function&& f, Args&&... args )`<br>Creates new fiber object and 
         - `f`: function to execute in the new fiber
         - `args... `: arguments to pass to the new function
     + `operator=( fiber&& other )`<br>Assigns the state of other to `*this` using move semantics.
-    + `bool joinable() const`<br>Checks whether the thread is joinable, i.e. potentially running in parallel context
+    + `bool joinable() const`<br>Checks whether the fiber is joinable, a fiber is joinable only if it is:
+        - The fiber is *not* the current fiber.
+        - The fiber has been started, may or may not ended.
+        - The fiber has *not* been joined.
+        - The fiber is running in the same scheduler as the current fiber.
     + `fiber::id get_id() const`<br>Returns the _id_ of the fiber
     + `static unsigned hardware_concurrency()`<br>Returns number of concurrent fibers supported by the implementation. The value should be considered only a hint.
     + `void join(bool propagate_exception=false)`<br>Blocks the current fiber until the fiber identified by `*this` finishes its execution.
