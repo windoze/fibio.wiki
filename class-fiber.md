@@ -14,7 +14,7 @@ explicit fiber( Function&& f, Args&&... args )`<br>Creates new fiber object and 
     + `operator=( fiber&& other )`<br>Assigns the state of other to `*this` using move semantics.
     + `bool joinable() const`<br>Checks whether the fiber is joinable, a fiber is joinable only if it is:
         - The fiber is *not* the current fiber.
-        - The fiber has been started, may or may not ended.
+        - The fiber has been started.
         - The fiber has *not* been joined.
         - The fiber is running in the same scheduler as the current fiber.
     + `fiber::id get_id() const`<br>Returns the _id_ of the fiber
