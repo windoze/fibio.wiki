@@ -21,5 +21,5 @@ Some extensions have been added into future package, includes:
 * `template<typename Fn> struct async_function`
 <BR>asynchronous wrapper for the function, wrapper accepts same arguments as the original function and returns a future.
 
-* `template<typename Fn> make_async`
+* `template<typename Fn> make_async(Fn &&fn)`
 <BR>creates `async_function` wrapper for the function.
