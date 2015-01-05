@@ -5,3 +5,4 @@
 * [`class promise`](http://en.cppreference.com/w/cpp/thread/promise)
 * [`class shared_future`](http://en.cppreference.com/w/cpp/thread/shared_future)
 * [`async`](http://en.cppreference.com/w/cpp/thread/async)
+* [Extensions]
