@@ -1,7 +1,9 @@
 Some extensions have been added into future package, includes:
 
 *`template<typename ...Futures> wait_for_all(Futures&... futures)`
+
 *`template<typename ...Futures> std::size_t wait_for_any(std::tuple<Futures&...> &&futures)`
+
 *`template<typename ...Futures> std::size_t wait_for_any(std::tuple<Futures&...> &futures)`<BR>wait for multiple futures until <B>all</B> of them are ready
 
 *`wait_for_any`<BR>wait for multiple futures until <B>any one</B> of them are ready, returns the index or iterator of ready future
