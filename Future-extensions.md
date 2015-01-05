@@ -6,8 +6,8 @@ Some extensions have been added into future package, includes:
 
 *`make_ready_future`<BR>returns a future in ready state, the value can be acquired immediately without blocking.
 
-*`async_executor`<BR>run function asynchronously in a fiber pool, returns a future.
+*`struct async_executor`<BR>run function asynchronously in a fiber pool, returns a future.
 
-*`async_function`<BR>asynchronous wrapper for the function, wrapper accepts same arguments as the original function and returns a future.
+*`struct async_function`<BR>asynchronous wrapper for the function, wrapper accepts same arguments as the original function and returns a future.
 
 *`make_async`<BR>creates `async_function` wrapper for the function.
